@@ -1,0 +1,7 @@
+Gift ID: GIFT001
+Gift Name: ₹50 Shopping Voucher
+Points Required: 50
+Gift Type: voucher
+Description: Get ₹50 off on your next purchase
+Status: Active
+Added Date: 19-04-2026

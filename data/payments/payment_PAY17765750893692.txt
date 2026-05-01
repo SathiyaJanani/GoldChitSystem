@@ -1,0 +1,9 @@
+Payment ID: PAY17765750893692
+Customer ID: 1
+Customer Name: ja
+Scheme ID: 1
+Payment Amount: ₹1900.0
+Payment Method: cash
+Payment Date: 21-03-2026
+Payment Status: SUCCESSFUL
+Transaction Date: 19-04-2026

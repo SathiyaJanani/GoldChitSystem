@@ -1,0 +1,10 @@
+Customer ID: cust1001
+Customer Name: janani
+Credit Score: 900
+Payment History: 1/0
+Rating: ⭐⭐⭐⭐⭐
+Total Payments: 2
+Late Payments: 0
+Credit Points: 60
+Redeemed Points: 0
+Last Updated: 19-04-2026

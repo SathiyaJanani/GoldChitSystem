@@ -1,0 +1,7 @@
+Gift ID: 1
+Gift Name: g
+Points Required: 20
+Gift Type: discount
+Description: w
+Status: Active
+Added Date: 19-04-2026

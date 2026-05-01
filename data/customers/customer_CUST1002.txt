@@ -1,0 +1,9 @@
+Customer ID: CUST1002
+Name: ja
+Phone: 12
+Email: 13
+Address: 12
+Username: ja
+Age: 20
+Monthly Income: ₹20000
+Registration Date: 19-04-2026

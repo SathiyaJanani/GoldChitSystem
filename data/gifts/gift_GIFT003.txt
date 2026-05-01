@@ -1,0 +1,7 @@
+Gift ID: GIFT003
+Gift Name: Silver Coin (2g)
+Points Required: 200
+Gift Type: physical
+Description: 2 gram pure silver coin
+Status: Active
+Added Date: 19-04-2026

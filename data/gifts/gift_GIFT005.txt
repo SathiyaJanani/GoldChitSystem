@@ -1,0 +1,7 @@
+Gift ID: GIFT005
+Gift Name: Free Making Charges
+Points Required: 500
+Gift Type: discount
+Description: 100% making charges waived off
+Status: Active
+Added Date: 19-04-2026

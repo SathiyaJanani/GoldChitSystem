@@ -1,0 +1,11 @@
+Scheme ID: 1
+Scheme Name: g
+Scheme Type: fixed
+Duration: 2 months
+Monthly Amount: ₹2000
+Min Amount: ₹-
+Max Amount: ₹-
+Start Date: 18-03-2026
+Status: Active
+Reason: -
+Created Date: 19-04-2026

@@ -1,0 +1,7 @@
+GIFT001|₹50 Shopping Voucher|50|voucher|Get ₹50 off on your next purchase|Active
+GIFT002|₹100 Discount Coupon|100|discount|₹100 discount on making charges|Active
+GIFT003|Silver Coin (2g)|200|physical|2 gram pure silver coin|Active
+GIFT004|Gold Discount (5%)|300|discount|5% discount on gold purchase|Active
+GIFT005|Free Making Charges|500|discount|100% making charges waived off|Active
+1|q|20|digital|j|Active
+1|g|20|discount|w|Active

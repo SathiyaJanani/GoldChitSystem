@@ -1,0 +1,9 @@
+Offer ID: 1
+Offer Name: g
+Offer Type: discount
+Discount: 5%
+Valid From: 19-04-2026
+Valid To: 21-04-2026
+Applicable Schemes: all
+Status: Active
+Created Date: 19-04-2026

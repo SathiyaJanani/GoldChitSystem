@@ -1,0 +1,7 @@
+Gift ID: GIFT002
+Gift Name: ₹100 Discount Coupon
+Points Required: 100
+Gift Type: discount
+Description: ₹100 discount on making charges
+Status: Active
+Added Date: 19-04-2026

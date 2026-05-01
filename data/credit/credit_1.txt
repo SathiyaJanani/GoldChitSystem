@@ -1,0 +1,10 @@
+Customer ID: 1
+Customer Name: ja
+Credit Score: 700
+Payment History: 1/0
+Rating: ⭐⭐⭐
+Total Payments: 5
+Late Payments: 1
+Credit Points: 40
+Redeemed Points: 20
+Last Updated: 19-04-2026

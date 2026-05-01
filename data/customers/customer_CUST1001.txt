@@ -1,0 +1,9 @@
+Customer ID: CUST1001
+Name: janani
+Phone: 123
+Email: 123
+Address: 123
+Username: janani
+Age: 18
+Monthly Income: ₹25555
+Registration Date: 19-04-2026

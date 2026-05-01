@@ -1,0 +1,9 @@
+Payment ID: PAY17765757313490
+Customer ID: cust1001
+Customer Name: janani
+Scheme ID: 1
+Payment Amount: ₹2000.0
+Payment Method: card
+Payment Date: 14-03-2026
+Payment Status: SUCCESSFUL
+Transaction Date: 19-04-2026

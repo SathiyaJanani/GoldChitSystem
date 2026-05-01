@@ -1,0 +1,7 @@
+Gift ID: GIFT004
+Gift Name: Gold Discount (5%)
+Points Required: 300
+Gift Type: discount
+Description: 5% discount on gold purchase
+Status: Active
+Added Date: 19-04-2026
